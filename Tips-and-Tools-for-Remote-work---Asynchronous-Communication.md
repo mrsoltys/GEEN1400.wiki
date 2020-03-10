@@ -4,3 +4,7 @@
 * AirTable
 
 * Slack - Slack is a chat tool that allows teams to communicate via different channels. It's commonly used in many industries, but Dr. Soltys doesn't love it.
+
+* Video
+   * Zoom
+   * Google Meet
