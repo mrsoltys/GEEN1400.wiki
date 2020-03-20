@@ -4,6 +4,7 @@ People:
  * Bold Student Success Center - Online Tutoring. Online Collaboration Tools
 
   * Whiteboarding:
+
 Tools to simulate circuits online:
 ===================================
  * TinkerCad - Build an arduino circuit and write code. Test them virtually. 
@@ -26,11 +27,11 @@ Other Software:
 App Creation:
 =============
  * https://www.invisionapp.com/ - Wireframe and prototype apps and user experience (UX)
- * MIT App Inventor - Create Apps for Android phones
+ * [MIT App Inventor](https://appinventor.mit.edu) - Create Apps for Android phones
  * https://blynk.io/ - Great existing app for displaying data or communicating with wireless microcontrollers like the photon or a raspberry pi.
 
 Video/Collaboration Tools
- * Zoom https://cuboulder.zoom.us/
-  * Google Meet meet.google.com
+ * [Zoom](https://cuboulder.zoom.us/)
+ * [Google Meet](meet.google.com)
   * Trello - Project Management 
   * Slack
